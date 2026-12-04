@@ -1,0 +1,104 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1448" height="808" viewBox="0 0 1448 808">
+  <title>Logotipo ASC</title>
+  <desc>Logotipo vetorizado com edifícios, letras ASC, telhado, janela e traço dourado.</desc>
+  <defs>
+    <linearGradient id="azul" x1="0%" y1="5%" x2="100%" y2="88%">
+      <stop offset="0" stop-color="#07172e"/>
+      <stop offset=".28" stop-color="#0b2c58"/>
+      <stop offset=".49" stop-color="#061a3a"/>
+      <stop offset=".67" stop-color="#0a2b57"/>
+      <stop offset=".85" stop-color="#071b3b"/>
+      <stop offset="1" stop-color="#08162e"/>
+    </linearGradient>
+    <linearGradient id="azul-c" xlink:href="#azul" x1="0%" y1="0%" x2="79%" y2="100%"/>
+    <linearGradient id="azul-torre" xlink:href="#azul" x1="0%" y1="10%" x2="100%" y2="72%"/>
+    <linearGradient id="dourado-torres" gradientUnits="userSpaceOnUse" x1="643" y1="85" x2="817" y2="251" spreadMethod="reflect">
+      <stop offset="0" stop-color="#87500e"/>
+      <stop offset=".13" stop-color="#ffcd68"/>
+      <stop offset=".31" stop-color="#a36112"/>
+      <stop offset=".47" stop-color="#d89425"/>
+      <stop offset=".62" stop-color="#ffc75c"/>
+      <stop offset=".79" stop-color="#a46212"/>
+      <stop offset="1" stop-color="#754109"/>
+    </linearGradient>
+    <linearGradient id="dourado-s" gradientUnits="userSpaceOnUse" x1="644" y1="447" x2="880" y2="651" spreadMethod="reflect">
+      <stop offset="0" stop-color="#a66313"/>
+      <stop offset=".23" stop-color="#ffc452"/>
+      <stop offset=".39" stop-color="#a46617"/>
+      <stop offset=".57" stop-color="#ffc34e"/>
+      <stop offset=".8" stop-color="#a26416"/>
+      <stop offset=".92" stop-color="#e5a434"/>
+      <stop offset="1" stop-color="#9b5a12"/>
+    </linearGradient>
+    <linearGradient id="dourado-telhado" gradientUnits="userSpaceOnUse" x1="260" y1="570" x2="677" y2="786">
+      <stop offset="0" stop-color="#a96917"/>
+      <stop offset=".16" stop-color="#ffcb65"/>
+      <stop offset=".31" stop-color="#b8751b"/>
+      <stop offset=".42" stop-color="#a26416"/>
+      <stop offset=".54" stop-color="#ffc95e"/>
+      <stop offset=".66" stop-color="#ac6b14"/>
+      <stop offset=".78" stop-color="#a96917"/>
+      <stop offset=".91" stop-color="#ffc556"/>
+      <stop offset="1" stop-color="#a56515"/>
+    </linearGradient>
+    <linearGradient id="dourado-base" gradientUnits="userSpaceOnUse" x1="908" y1="650" x2="1359" y2="776">
+      <stop offset="0" stop-color="#b67a26"/>
+      <stop offset=".29" stop-color="#ac6b17"/>
+      <stop offset=".48" stop-color="#ffc454"/>
+      <stop offset=".64" stop-color="#a46718"/>
+      <stop offset=".83" stop-color="#de9c2f"/>
+      <stop offset="1" stop-color="#915410"/>
+    </linearGradient>
+  </defs>
+
+  <g id="letra-a" inkscape:groupmode="layer" inkscape:label="Letra A">
+    <path fill="url(#azul)" stroke="#102a4d" stroke-width="1.4" stroke-linejoin="round"
+      d="M110 781 C156 774 178 736 197 700 L438 226 Q442 219 445 226 L616 582 C655 662 686 724 733 761 C763 785 789 794 828 790 C804 799 767 799 743 792 C696 780 656 749 615 709 C588 683 559 653 541 633 L410 360 L226 707 C206 743 206 768 251 781 C213 783 153 782 110 782 Z"/>
+  </g>
+
+  <g id="casa" inkscape:groupmode="layer" inkscape:label="Telhado e janela">
+    <path fill="url(#dourado-telhado)" stroke="#bb8231" stroke-width="1.4" stroke-linejoin="round"
+      d="M228 730 C244 700 270 673 292 651 L425 531 L570 663 C639 729 690 779 747 794 C708 791 669 776 628 748 C569 709 500 645 425 584 Z"/>
+    <path fill="none" stroke="#ffcc6c" stroke-width="1.25" opacity=".7"
+      d="M232 723 C250 693 274 669 295 650 L425 533 L554 650"/>
+    <g fill="url(#azul)" stroke="#0f2645" stroke-width="1">
+      <rect x="372.5" y="670.5" width="43.5" height="43" rx=".65"/>
+      <rect x="433.5" y="670.5" width="43" height="43" rx=".65"/>
+      <rect x="372.5" y="724.5" width="43.5" height="43" rx=".65"/>
+      <rect x="433.5" y="724.5" width="43" height="43" rx=".65"/>
+    </g>
+  </g>
+
+  <g id="edificios" inkscape:groupmode="layer" inkscape:label="Edifícios">
+    <path fill="url(#dourado-torres)" stroke="#bd822e" stroke-width="1.25" stroke-linejoin="round"
+      d="M615 275 L667 246 L667 100 L739 44 Q742 41 742 45 L742 139 L797 173 L797 342 L786 339 L786 179 L742 152 L742 172 L731 166 L731 64 L678 107 L678 242 L695 234 L695 352 L684 357 L684 251 L626 283 L626 437 L615 423 Z"/>
+    <path fill="none" stroke="#ffd180" stroke-width="1.15" opacity=".64"
+      d="M617 421 L617 276 L669 247 L669 101 L739 46 M685 354 L685 249 L626 281 M744 143 L794 174 L794 338"/>
+    <g fill="url(#azul-torre)" stroke="#102a4d" stroke-width="1" stroke-linejoin="round">
+      <path d="M638 291 L671 275 L671 365 C658 374 647 385 638 395 Z"/>
+      <path d="M707.5 150.5 L742 171 L741.5 339 C730 340.5 719 343 707.5 347 Z"/>
+      <path d="M755.5 180 L773 189 L773 338 L755 338 Z"/>
+    </g>
+  </g>
+
+  <g id="letra-s" inkscape:groupmode="layer" inkscape:label="Letra S">
+    <path fill="url(#dourado-s)" stroke="#a96f24" stroke-width="1.65" stroke-linejoin="round"
+      d="M862 459 C850 422 832 392 797 376 C762 360 727 367 706 388 C687 406 681 433 690 456 C700 481 737 502 780 526 C840 559 892 595 894 651 C899 710 848 763 788 764 C778 764 766 762 758 760 C800 759 835 728 839 692 C844 646 811 614 755 584 C700 554 651 529 639 485 C623 431 661 372 724 356 C754 348 786 354 810 364 C832 374 845 383 864 370 Q867 369 865 392 L863 458 Q863 462 862 459 Z"/>
+    <path fill="none" stroke="#ffd174" stroke-width="1.25" opacity=".62"
+      d="M760 760 C804 755 834 727 840 691 C846 646 814 615 758 585 C702 555 652 530 640 485 C625 433 663 373 725 357 C755 349 785 355 809 365 C831 375 845 383 864 371"/>
+  </g>
+
+  <g id="letra-c" inkscape:groupmode="layer" inkscape:label="Letra C">
+    <path fill="url(#azul-c)" stroke="#132b4d" stroke-width="1.75" stroke-linejoin="round"
+      d="M1298 271 L1298 363 Q1298 368 1293 364 C1284 310 1255 271 1207 256 C1149 238 1093 251 1052 280 C1001 316 965 377 957 452 C948 526 960 595 997 646 C1032 695 1078 724 1129 727 C1065 741 1000 717 954 678 C899 631 869 567 871 493 C872 401 908 329 969 281 C1033 230 1112 223 1170 232 C1221 238 1264 249 1296 267 Q1298 268 1298 271 Z"/>
+    <path fill="none" stroke="#315789" stroke-width="1.05" opacity=".58"
+      d="M872 489 C875 402 910 330 969 283 C1032 232 1111 224 1170 233 C1221 239 1263 250 1296 269"/>
+  </g>
+
+  <g id="base-dourada" inkscape:groupmode="layer" inkscape:label="Traço dourado">
+    <path fill="url(#dourado-base)" stroke="#a96e24" stroke-width="1.6" stroke-linejoin="round"
+      d="M907 692 C963 726 1020 739 1085 737 C1180 734 1274 697 1330 650 C1345 637 1357 622 1365 614 C1354 646 1331 678 1304 701 C1254 745 1168 778 1083 777 C1007 776 946 746 907 703 Z"/>
+    <path fill="none" stroke="#ffd078" stroke-width="1.18" opacity=".7"
+      d="M909 694 C965 728 1021 740 1085 738 C1182 735 1274 698 1330 651 C1345 638 1356 625 1363 617"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/storage/app/private/*
+/storage/framework/**/*.php
+/storage/logs/*.log
+/bootstrap/cache/*.php
+/database/*.sqlite
+/tests/__pycache__/
+*.py[cod]
+
+/dist/

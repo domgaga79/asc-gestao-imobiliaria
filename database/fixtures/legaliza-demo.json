@@ -1,0 +1,328 @@
+[
+  {
+    "type": "diagnosis",
+    "label": "Vistoria inicial fictícia",
+    "evidence": true,
+    "data": {
+      "summary": "Núcleo ilustrativo para homologação. As coordenadas não representam limites reais.",
+      "estimated_lots": 2,
+      "estimated_families": 2,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -38.49,
+              -12.971
+            ],
+            [
+              -38.489,
+              -12.971
+            ],
+            [
+              -38.489,
+              -12.97
+            ],
+            [
+              -38.49,
+              -12.97
+            ],
+            [
+              -38.49,
+              -12.971
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "type": "request",
+    "label": "Requerimento da associação fictícia",
+    "evidence": true,
+    "data": {
+      "applicant": "Associação Exemplo do Núcleo Horizonte",
+      "capacity": "Associação fictícia para homologação",
+      "protocol": "DEMO-MUNIC-001",
+      "protocol_date": "2026-01-12",
+      "requested_mode": "REURB-S"
+    }
+  },
+  {
+    "type": "classification",
+    "label": "Instauração e modalidade demonstrativas",
+    "evidence": true,
+    "data": {
+      "decision": "Instaurada",
+      "modality": "REURB-S",
+      "act": "ATO-DEMO-001",
+      "date": "2026-01-15",
+      "reason": "Decisão simulada, sem efeito administrativo."
+    }
+  },
+  {
+    "type": "registry",
+    "label": "Matrícula de origem demonstrativa",
+    "evidence": true,
+    "data": {
+      "registry_office": "Cartório fictício",
+      "registry_number": "ORIGEM-DEMO-001",
+      "holder": "Titular fictício",
+      "certificate": "CERT-DEMO-001",
+      "date": "2026-01-18"
+    }
+  },
+  {
+    "type": "notice",
+    "label": "AR ao titular fictício",
+    "evidence": true,
+    "data": {
+      "recipient": "Titular fictício",
+      "capacity": "Titular registral",
+      "method": "AR",
+      "proof": "AR-DEMO-001",
+      "event_on": "2026-01-20",
+      "due_on": "2026-02-19",
+      "outcome": "Sem manifestação"
+    }
+  },
+  {
+    "type": "notice",
+    "label": "Impugnação do confrontante fictício",
+    "evidence": true,
+    "data": {
+      "recipient": "Confrontante fictício",
+      "capacity": "Confrontante",
+      "method": "AR",
+      "proof": "AR-DEMO-002",
+      "event_on": "2026-01-20",
+      "due_on": "2026-02-19",
+      "outcome": "Impugnação",
+      "resolution": "Composição simulada registrada no comprovante."
+    }
+  },
+  {
+    "type": "notice_review",
+    "label": "Conferência de notificações",
+    "evidence": true,
+    "data": {
+      "assessment": "Cumpridas",
+      "reason": "AR e manifestação conferidos no cenário demonstrativo."
+    }
+  },
+  {
+    "type": "lot",
+    "label": "Lote 01",
+    "evidence": false,
+    "data": {
+      "code": "01",
+      "area": "180.50",
+      "boundaries": "Via fictícia e lote 02",
+      "buildings": "Uma residência fictícia",
+      "registry_id": "@origem",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -38.4899,
+              -12.9709
+            ],
+            [
+              -38.4895,
+              -12.9709
+            ],
+            [
+              -38.4895,
+              -12.9703
+            ],
+            [
+              -38.4899,
+              -12.9703
+            ],
+            [
+              -38.4899,
+              -12.9709
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "type": "lot",
+    "label": "Lote 02",
+    "evidence": false,
+    "data": {
+      "code": "02",
+      "area": "192.75",
+      "boundaries": "Via fictícia e lote 01",
+      "buildings": "Uma residência fictícia",
+      "registry_id": "@origem",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -38.48945,
+              -12.9709
+            ],
+            [
+              -38.48908,
+              -12.9709
+            ],
+            [
+              -38.48908,
+              -12.9703
+            ],
+            [
+              -38.48945,
+              -12.9703
+            ],
+            [
+              -38.48945,
+              -12.9709
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "type": "household",
+    "label": "Família de demonstração A",
+    "evidence": true,
+    "data": {
+      "lot_id": "@01",
+      "occupant": "Família Exemplo A",
+      "members": 3,
+      "occupancy": "Ocupação residencial simulada."
+    }
+  },
+  {
+    "type": "household",
+    "label": "Família de demonstração B",
+    "evidence": true,
+    "data": {
+      "lot_id": "@02",
+      "occupant": "Família Exemplo B",
+      "members": 2,
+      "occupancy": "Ocupação residencial simulada."
+    }
+  },
+  {
+    "type": "project",
+    "label": "Projeto técnico fictício R01",
+    "evidence": true,
+    "data": {
+      "revision": "R01",
+      "professional": "Equipe técnica fictícia",
+      "art_rrt": "ART-DEMO-0001",
+      "scope": "Planta, memorial, estudo preliminar e cronograma exemplificativo."
+    }
+  },
+  {
+    "type": "review",
+    "label": "Exigência de revisão de planta",
+    "evidence": false,
+    "data": {
+      "sector": "Urbanismo fictício",
+      "requirement": "Conferir indicação do acesso dos lotes.",
+      "due_on": "2026-03-20",
+      "response": "Indicações conferidas na versão R01 do exercício.",
+      "outcome": "Validada"
+    }
+  },
+  {
+    "type": "sanitation",
+    "label": "Saneamento demonstrativo",
+    "evidence": true,
+    "data": {
+      "authority": "Setor municipal fictício",
+      "assessment": "Peças e exigências conferidas no exercício.",
+      "date": "2026-03-23"
+    }
+  },
+  {
+    "type": "approval",
+    "label": "Aprovação demonstrativa",
+    "evidence": true,
+    "data": {
+      "decision": "Aprovado",
+      "authority": "Autoridade municipal fictícia",
+      "act": "ATO-DEMO-002",
+      "date": "2026-03-30",
+      "publication": "PUBLICACAO-DEMO-001",
+      "project_revision": "R01"
+    }
+  },
+  {
+    "type": "crf",
+    "label": "CRF fictícia expedida",
+    "evidence": true,
+    "data": {
+      "issuer": "Município fictício",
+      "number": "CRF-DEMO-001",
+      "date": "2026-04-01",
+      "responsibilities": "Cronograma e responsáveis exemplificativos.",
+      "rights": "Direitos demonstrativos referenciados nos lotes 01 e 02."
+    }
+  },
+  {
+    "type": "filing",
+    "label": "Protocolo e registro simulado",
+    "evidence": true,
+    "data": {
+      "registry_office": "Cartório fictício",
+      "protocol": "RI-DEMO-001",
+      "date": "2026-04-03",
+      "outcome": "Registrado"
+    }
+  },
+  {
+    "type": "return_note",
+    "label": "Nota devolutiva simulada",
+    "evidence": true,
+    "data": {
+      "number": "NOTA-DEMO-001",
+      "requirement": "Conferir referência cruzada do memorial.",
+      "response": "Memorial reapresentado no protocolo RI-DEMO-001.",
+      "outcome": "Validada"
+    }
+  },
+  {
+    "type": "title",
+    "label": "Titulação do lote 01",
+    "evidence": false,
+    "data": {
+      "lot_id": "@01",
+      "registry_number": "DEF-DEMO-001",
+      "beneficiary": "Família Exemplo A",
+      "right": "Direito fictício para homologação",
+      "date": "2026-04-15"
+    }
+  },
+  {
+    "type": "title",
+    "label": "Titulação do lote 02",
+    "evidence": false,
+    "data": {
+      "lot_id": "@02",
+      "registry_number": "DEF-DEMO-002",
+      "beneficiary": "Família Exemplo B",
+      "right": "Direito fictício para homologação",
+      "date": "2026-04-15"
+    }
+  },
+  {
+    "type": "post",
+    "label": "Atualização cadastral simulada",
+    "evidence": true,
+    "data": {
+      "protocol": "CAD-DEMO-001",
+      "sector": "Cadastro municipal fictício",
+      "outcome": "Cadastro fictício atualizado para os dois lotes.",
+      "date": "2026-04-20"
+    }
+  }
+]

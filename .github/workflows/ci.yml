@@ -1,0 +1,36 @@
+name: ASC - validação e pacote
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ROOT_PASSWORD: test-root
+          MARIADB_DATABASE: asc_test
+          MARIADB_USER: asc_test
+          MARIADB_PASSWORD: asc_test
+        ports:
+          - 3306:3306
+        options: --health-cmd="healthcheck.sh --connect --innodb_initialized" --health-interval=5s --health-timeout=3s --health-retries=15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: mbstring, pdo_mysql, pdo_sqlite, dom, fileinfo
+      - run: composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+      - run: bash tests/run-smoke.sh
+      - run: bash tests/run-smoke.sh
+        env:
+          ASC_SMOKE_DB_CONNECTION: mysql
+          DB_HOST: 127.0.0.1
+          DB_DATABASE: asc_test
+          DB_USERNAME: asc_test
+          DB_PASSWORD: asc_test
+      - run: bash package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: asc-cpanel
+          path: dist/ASC-Gestao-Imobiliaria-cPanel.zip

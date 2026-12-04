@@ -1,0 +1,33 @@
+{
+  "id": "/sistema/",
+  "name": "ASC - Legalização & Soluções Imobiliárias",
+  "short_name": "ASC",
+  "description": "Sistema ASC para gestão imobiliária e acompanhamento de Regularização imobiliária e REURB.",
+  "lang": "pt-BR",
+  "start_url": "/sistema/entrar",
+  "scope": "/sistema/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#10263a",
+  "background_color": "#10263a",
+  "icons": [
+    {
+      "src": "/sistema/icons/asc-app-brand-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sistema/icons/asc-app-brand-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sistema/icons/asc-app-brand-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
