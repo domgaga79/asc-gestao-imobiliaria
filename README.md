@@ -1,5 +1,7 @@
 # ASC Imobiliária · Gestão e Regulariza
 
+[Arquitetura e ambiente de homologação](docs/ARQUITETURA.md)
+
 MVP de homologação Bacuri Digital para hospedagem compartilhada cPanel. Aplicação Laravel 12 com Blade e MariaDB/MySQL, via PDO. O ZIP inclui o código, dependências Composer travadas, migração, testes e configuração de CI.
 
 ## Capturas de tela
