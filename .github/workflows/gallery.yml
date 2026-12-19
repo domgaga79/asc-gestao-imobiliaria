@@ -1,11 +1,8 @@
 name: Galeria - homologação
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
 jobs:
   test:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[galeria-imobiliaria]')
     runs-on: ubuntu-latest
     permissions:
       contents: read

@@ -1,6 +1,5 @@
 """Browser screenshots from the disposable CI smoke-test database only."""
 import os
-import base64
 from pathlib import Path
 from http.cookiejar import CookieJar
 from urllib.parse import urlsplit
@@ -60,9 +59,3 @@ def capture_gallery(admin):
             page.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=76,
                             animations="disabled", full_page=False)
         browser.close()
-    # Temporary transport for publishing the reviewed screenshots via GitHub.
-    for file in sorted(out.glob("*.jpg")):
-        encoded = base64.b64encode(file.read_bytes()).decode("ascii")
-        for i in range(0, len(encoded), 3000):
-            print(f"SCREENSHOT {file.name} {i//3000}: {encoded[i:i+3000]}")
-        print(f"SCREENSHOT_END {file.name} {len(encoded)}")

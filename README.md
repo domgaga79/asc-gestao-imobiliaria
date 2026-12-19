@@ -12,6 +12,28 @@ MVP de homologação Bacuri Digital para hospedagem compartilhada cPanel. Aplica
 
 As capturas ilustram telas do sistema e da presença pública da ASC.
 
+### Galeria de homologação — 19/12/2026
+
+Capturas reais do navegador em banco MariaDB descartável, com imóveis, pessoas, oportunidades e processos fictícios. [Execução aprovada](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/runs/50489377639) · [Reproduzir capturas via GitHub Actions](https://github.com/domgaga79/asc-gestao-imobiliaria/actions/workflows/gallery.yml).
+
+| Visão geral | Imóveis |
+|---|---|
+| ![Painel e funil comercial](docs/screenshots/dashboard.jpg) | ![Carteira de imóveis](docs/screenshots/imoveis.jpg) |
+
+| CRM e oportunidades | Captações |
+|---|---|
+| ![Oportunidades](docs/screenshots/crm.jpg) | ![Captações](docs/screenshots/captacoes.jpg) |
+
+| Regulariza | Legaliza |
+|---|---|
+| ![Atendimentos de regularização](docs/screenshots/regulariza.jpg) | ![Processos Legaliza](docs/screenshots/legaliza.jpg) |
+
+**Legaliza — nove etapas do processo e documentação**
+
+![Etapas do Legaliza em um núcleo fictício](docs/screenshots/legaliza-etapas.jpg)
+
+As imagens não são capturas de uma base de produção.
+
 ## O que está implementado
 
 - Painel com indicadores, funil comercial e listas filtradas.
