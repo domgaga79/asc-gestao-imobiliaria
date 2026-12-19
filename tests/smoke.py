@@ -37,8 +37,12 @@ def save(opener, module, record=None, **fields):
 
 
 def selected_relation(page, name):
-    select = re.search(rf'<select name="{re.escape(name)}"[^>]*>(.*?)</select>', page, re.S)[1]
-    return int(re.search(r'<option value="(\d+)" selected', select)[1])
+    # The field may include accessibility attributes (id) before its name.
+    select = re.search(rf'<select\b[^>]*\sname="{re.escape(name)}"[^>]*>(.*?)</select>', page, re.S)
+    assert select is not None, f"Missing relation field: {name}"
+    option = re.search(r'<option\b[^>]*\svalue="(\d+)"[^>]*\sselected\b', select[1])
+    assert option is not None, f"No numeric selection for relation: {name}"
+    return int(option[1])
 
 
 if __name__ == "__main__":
