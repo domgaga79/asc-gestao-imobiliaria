@@ -1,5 +1,6 @@
 """Drive the Legaliza workflow through authenticated HTTP forms."""
 import io
+import os
 import json
 from pathlib import Path
 import re
@@ -25,6 +26,10 @@ with admin.open(BASE + "/legaliza/1/exportar/tar") as response:
     with tarfile.open(fileobj=io.BytesIO(response.read())) as archive:
         assert "dossie.json" in archive.getnames() and "mapa.geojson" in archive.getnames()
         assert len([name for name in archive.getnames() if name.startswith("documentos/")]) == len(demo["attachments"])
+
+if os.getenv("CAPTURE_SCREENSHOTS") == "1":
+    from capture_gallery import capture_gallery
+    capture_gallery(admin)
 
 url, _ = post(admin, "/legaliza", "/legaliza", code="LEGALIZA-HTTP-01", name="Núcleo teste HTTP",
               municipality="Salvador / BA", assignee_id=1)
