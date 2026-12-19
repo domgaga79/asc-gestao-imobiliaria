@@ -21,7 +21,15 @@
             @if($heading !== 'id')<label>Busca<input name="q" value="{{ $search }}" placeholder="{{ $fields[$heading][0] }}"></label>@endif
             @if(isset($fields['status']))
                 <label>Situação<select name="status"><option value="">Todas</option>
-                    @foreach($fields['status'][3] + array_intersect_key(['active' => 'Em acompanhamento', 'overdue' => 'Retornos vencidos', 'future' => 'Futuras'], array_flip($module === 'opportunities' ? ['active', 'overdue'] : ($module === 'visits' ? ['future'] : ($module === 'cases' ? ['active'] : []))) as $key => $label)
+                    @php
+                        $specialStatusOptions = [
+                        'opportunities' => ['active' => 'Em acompanhamento', 'overdue' => 'Retornos vencidos'],
+                        'visits' => ['future' => 'Futuras'],
+                        'cases' => ['active' => 'Em acompanhamento'],
+                        ];
+                        $statusOptions = $fields['status'][3] + ($specialStatusOptions[$module] ?? []);
+                    @endphp
+                    @foreach($statusOptions as $key => $label)
                         <option value="{{ $key }}" @selected($filter === (string) $key)>{{ $label }}</option>
                     @endforeach
                 </select></label>
