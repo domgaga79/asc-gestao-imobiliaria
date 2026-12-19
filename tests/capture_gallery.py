@@ -56,6 +56,7 @@ def capture_gallery(admin):
             assert page.locator("aside").is_visible(), name
             assert page.evaluate("Array.from(document.styleSheets).some(s => s.href && s.href.includes('asc.css') && s.cssRules.length > 0)"), "CSS not loaded"
             page.evaluate("document.fonts.ready")
+            assert page.locator("aside .brand img").first.evaluate("(img) => img.complete && img.naturalWidth > 0"), "Brand image not loaded"
             page.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=76,
                             animations="disabled", full_page=False)
         browser.close()
