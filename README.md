@@ -116,3 +116,26 @@ Cadastre primeiro a pessoa, o imóvel e o caso em **Regulariza**. Depois, em **E
 Senhas novas e redefinidas aceitam de 8 a 72 caracteres. Na criação/edição de conta, o botão **Mostrar** alterna a visibilidade somente no formulário atual. Arquivos PDF de imóveis são armazenados no disco privado e baixados pela rota autenticada.
 
 Referências federais para validação com o município: [Lei nº 13.465/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm) e [Decreto nº 9.310/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9310.htm).
+
+
+<!-- BACURI-COPYRIGHT-BEGIN -->
+
+## Direitos autorais e licenciamento
+
+**Copyright (c) 2026 Bacuri Digital - Iuri Abreu Garcia.**
+
+Todos os direitos reservados sobre o codigo
+proprietario de titularidade de seus autores.
+
+O uso comercial do codigo proprietario depende
+de autorizacao expressa ou licenciamento.
+
+Consulte [Direitos autorais](COPYRIGHT.md).
+
+Licencas de terceiros e direitos anteriormente
+concedidos permanecem respeitados.
+
+**Contratacao e demonstracoes:**
+https://bacuridigital.com
+
+<!-- BACURI-COPYRIGHT-END -->
