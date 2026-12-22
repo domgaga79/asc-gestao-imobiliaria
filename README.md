@@ -4,6 +4,8 @@
 
 MVP de homologação Bacuri Digital para hospedagem compartilhada cPanel. Aplicação Laravel 12 com Blade e MariaDB/MySQL, via PDO. O ZIP inclui o código, dependências Composer travadas, migração, testes e configuração de CI.
 
+[Visitar a vitrine pública da ASC](https://asc.bacuridigital.com/) · A vitrine apresenta os imóveis e serviços da imobiliária.
+
 ## Capturas de tela
 
 | Painel de gestão | Site público |
